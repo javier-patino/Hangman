@@ -43,6 +43,9 @@ public class HangmanController {
     private Label lblMensaje;
 
     private List<Label> casillasLabels = new ArrayList<>();
+    private final BancoPalabras bancoPalabras = new BancoPalabras();
+    private final Historial historial = new Historial();
+    private Partida partida;
 
     @FXML
     public void iniciarNuevaPartida() {
@@ -70,6 +73,7 @@ public class HangmanController {
                     "Error al leer palabras.txt: " + e.getMessage()
             );
         }
+    }
 
         // Crea las casillas de acuerdo con la longitud de la palabra
         private void dibujarCasillas(int longitud) {
