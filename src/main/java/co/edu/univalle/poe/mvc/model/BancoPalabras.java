@@ -20,7 +20,7 @@ public class BancoPalabras {
     private final String ruta = "palabras.txt";
     private final Random random = new Random();
 
-    //Aqui se ee el archivo y selecciona una palabra aleatoria.//
+    //Aqui se lee el archivo y selecciona una palabra aleatoria.
     public String seleccionarPalabra() throws IOException {
 
         List<String> palabras = Files.readAllLines(Paths.get(ruta));
