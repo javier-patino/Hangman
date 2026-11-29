@@ -1,0 +1,10 @@
+palabra
+computador
+programacion
+sistemas
+universidad
+eventos
+pantalla
+ingenieria
+algoritmo
+java
