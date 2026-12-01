@@ -185,8 +185,7 @@ public class HangmanController {
             try {
 
                 String contenido = historial.consultarHistorial();
-
-                TextArea area = new TextArea(contenido);
+                TextArea area = new TextArea("Jugador,Palabra,Resultado,Errores\n" +  contenido);
 
                 area.setEditable(false);
                 area.setWrapText(true);
